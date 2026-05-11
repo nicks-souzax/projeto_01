@@ -1,0 +1,1 @@
+Set-Content style.css 'body { background: #121212; color: #00ff88; font-family: "Segoe UI", sans-serif; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; } .box { border: 2px solid #00ff88; padding: 30px; border-radius: 15px; box-shadow: 0 0 20px rgba(0,255,136,0.2); text-align: center; }'
